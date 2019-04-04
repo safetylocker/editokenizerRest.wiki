@@ -3,3 +3,4 @@ EDI tokenizer is a REST service designed and developed to be used in EAI platfor
 The lastest build can be downloaded from https://mymavenrepo.com/repo/IJONP3PuB0bQE6n5lHk1/com/securitybox/ediTokenizerRest/ and run it as a standalone application. 
 
 "java -jar ediTokenizerRest-<version>-<date/build#>.jar" 
+
