@@ -1,2 +1,5 @@
-EDI tokenizer is a REST service designed and developed to be used in EAI platforms to address privacy concerns over personally identifiable information (PII) transferred through electronic messages such as EDIFACT, CSV . Implementation of this REST interface is available for evaluation at http://safetylocker.eu:8080/swagger-ui.html#. The lastest build can be downloaded from https://mymavenrepo.com/repo/IJONP3PuB0bQE6n5lHk1/com/securitybox/ediTokenizerRest/ and run it as a standalone application. "java -jar ediTokenizerRest-<version>-<date/build#>.jar  Welcome to the editokenizerRest wiki!
->.jar  
+EDI tokenizer is a REST service designed and developed to be used in EAI platforms to address privacy concerns over personally identifiable information (PII) transferred through electronic messages such as EDIFACT, CSV . Implementation of this REST interface is available for evaluation at http://safetylocker.eu:8080/swagger-ui.html#. 
+
+The lastest build can be downloaded from https://mymavenrepo.com/repo/IJONP3PuB0bQE6n5lHk1/com/securitybox/ediTokenizerRest/ and run it as a standalone application. 
+
+"java -jar ediTokenizerRest-<version>-<date/build#>.jar" 
