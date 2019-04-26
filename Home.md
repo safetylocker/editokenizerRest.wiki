@@ -10,7 +10,7 @@ The latest build can be downloaded from https://mymavenrepo.com/repo/IJONP3PuB0b
 ## How to run
 "java -jar ediTokenizerRest-<version>-<date/build#>.jar" 
 
-##Other requirements
+## Other requirements
 Generate a key store and provide the password to keystore file.
 keytool -genseckey -alias ignite.master.key -keystore ignite_keystore.jks -storetype PKCS12 -keyalg aes -storepass password -keysize 256
 
